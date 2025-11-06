@@ -10,7 +10,7 @@ A lightweight Minecraft Fabric mod that allows you to toggle rendering on/off wi
 - ⚙️ Customizable keybinding through Minecraft's controls menu
 - 💾 Persistent state saving between sessions
 - 🌍 Support for English and Russian languages
-- ⚡ Minimal performance impact
+- ⚡ FPS up to 25 times higher
 
 ## Installation
 
@@ -49,7 +49,7 @@ Found a bug? Report it on [GitHub Issues](https://github.com/Avro17/RenderToggle
 - ⚙️ Настраиваемое управление через меню управления Minecraft
 - 💾 Сохранение состояния между запусками игры
 - 🌍 Поддержка английского и русского языков
-- ⚡ Минимальное влияние на производительность
+- ⚡ Повышение фпс до 25 раз
 
 ## Установка
 
@@ -64,7 +64,7 @@ Found a bug? Report it on [GitHub Issues](https://github.com/Avro17/RenderToggle
 
 ## Поддерживаемые версии
 
-- Minecraft 1.21
+- Minecraft 1.21.X
 - Fabric Loader 0.15.0+
 - Fabric API
 

@@ -1,4 +1,5 @@
 {
-  "key.rendertoggle.toggle": "Переключить рендеринг",
-  "category.rendertoggle.main": "Render Toggle"
+  "key.rendertoggle.toggle": "Переключить рендер",
+  "category.rendertoggle.main": "Переключатель рендера",
+  "key.category.rendertoggle.main": "Переключатель рендера"
 }

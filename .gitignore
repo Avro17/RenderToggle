@@ -1,8 +1,35 @@
+# Gradle
 .gradle/
 build/
+out/
+classes/
+
+# Eclipse
+*.launch
+.settings/
+.metadata/
+.classpath
+.project
+
+# IntelliJ IDEA
 .idea/
-.vscode/
 *.iml
-run/
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# macOS
 .DS_Store
+
+# Windows
 Thumbs.db
+
+# Fabric
+run/
+logs/
+
+# Other
+*.log
+*.lock

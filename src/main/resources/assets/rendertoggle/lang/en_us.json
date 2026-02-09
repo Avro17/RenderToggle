@@ -1,4 +1,5 @@
 {
-  "key.rendertoggle.toggle": "Toggle Rendering",
-  "category.rendertoggle.main": "Render Toggle"
+  "key.rendertoggle.toggle": "Toggle Render",
+  "category.rendertoggle.main": "Render Toggle",
+  "key.category.rendertoggle.main": "Render Toggle"
 }
